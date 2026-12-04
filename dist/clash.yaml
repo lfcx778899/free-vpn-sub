@@ -130,44 +130,23 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E7%88%B1%E5%B0%94%E5%85%B0+V2CROSS.COM"
+  - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
     type: "vless"
-    server: "83.141.73.90"
+    server: "168.113.143.80"
     port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    uuid: "d6f86ea2-e932-1b61-aa54-e5203d42c173"
     network: "tcp"
-    sni: "e293c7t.us6.h1clayd.click"
+    sni: "charts.larchstatic.com"
     udp: true
 
-  - name: "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
+  - name: "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
     type: "vless"
-    server: "31.58.212.76"
-    port: 8443
-    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    server: "46.247.109.135"
+    port: 443
+    uuid: "e5827b6d-aa77-4ab8-a670-24193cfd1ec5"
     network: "tcp"
-    sni: "frames.larchstatic.com"
+    sni: "graff.cosmograff.com"
     udp: true
-
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
   - name: "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
     type: "vless"
@@ -176,6 +155,38 @@ proxies:
     uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
     network: "tcp"
     sni: "glyphs.larchstatic.com"
+    udp: true
+
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "美国 CloudFlare节点"
+    type: "vmess"
+    server: "continent-urw-caribbean-respective.trycloudflare.com"
+    port: 443
+    cipher: "auto"
+    uuid: "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea"
+    alterId: 0
+    network: "ws"
+
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
+    type: "vless"
+    server: "196.242.3.9"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    network: "tcp"
+    sni: "c12d96t.es7.h1clayd.click"
     udp: true
 
   - name: "%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0169"
@@ -1076,13 +1087,6 @@ proxies:
     cipher: "aes-128-gcm"
     password: "Bwlqh7GcFB"
 
-  - name: "%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-0288"
-    type: "ss"
-    server: "5.188.181.201"
-    port: 9001
-    cipher: "aes-256-cfb"
-    password: "UkXRsXvR6buDMG2Y"
-
 proxy-groups:
   - name: Proxy
     type: select
@@ -1103,12 +1107,13 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E7%88%B1%E5%B0%94%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
       - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "美国 CloudFlare节点"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
+      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0169"
       - "%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0164"
       - "%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.236-0173"
@@ -1117,7 +1122,6 @@ proxy-groups:
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0168"
       - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.27.183-0163"
       - "%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0179"
-      - "%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0180"
   - name: Auto
     type: url-test
     proxies:
@@ -1136,12 +1140,13 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E7%88%B1%E5%B0%94%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
       - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "美国 CloudFlare节点"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E4%BC%8A%E6%9C%97+V2CROSS.COM"
+      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0169"
       - "%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0164"
       - "%F0%9F%87%BA%F0%9F%87%B8US-37.19.198.236-0173"
@@ -1150,7 +1155,6 @@ proxy-groups:
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0168"
       - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.27.183-0163"
       - "%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0179"
-      - "%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0180"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
