@@ -130,45 +130,13 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-    type: "ss"
-    server: "202.50.253.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%E7%BE%8E%E5%9B%BD+%E7%BA%BD%E7%BA%A6%28Prudential%29"
+  - name: "%E7%91%9E%E5%A3%AB+V2CROSS.COM"
     type: "vless"
-    server: "48.102.48.94"
+    server: "194.147.173.117"
     port: 443
-    uuid: "8c0676ea-ac9f-4de5-9c6f-b0de31e38704"
-    network: "tcp"
-    sni: "ch.primarymaster.online"
-    udp: true
-
-  - name: "%E7%AB%8B%E9%99%B6%E5%AE%9B+V2CROSS.COM"
-    type: "vless"
-    server: "89.40.0.183"
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: "tcp"
-    sni: "bdc5a0t.lt3.h1clayd.click"
-    udp: true
-
-  - name: "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-    type: "vless"
-    server: "196.196.148.85"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "tcp"
-    sni: "5d0319t.nl7.h1clayd.click"
+    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
+    network: "ws"
+    sni: "uk1.connectsuite.org"
     udp: true
 
   - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
@@ -187,21 +155,28 @@ proxies:
     sni: "api-v1-6b10251e.vmagnum.win"
     udp: true
 
-  - name: "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
-    type: "vless"
-    server: "196.242.3.9"
-    port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    network: "tcp"
-    sni: "c12d96t.es7.h1clayd.click"
-    udp: true
-
   - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
     type: "ss"
-    server: "202.50.253.72"
+    server: "202.50.253.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
+    type: "vless"
+    server: "196.196.148.85"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: "tcp"
+    sni: "5d0319t.nl7.h1clayd.click"
+    udp: true
 
   - name: "%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0218"
     type: "ss"
@@ -1087,6 +1062,27 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
 
+  - name: "%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-0323"
+    type: "ss"
+    server: "5.188.181.201"
+    port: 9030
+    cipher: "aes-256-cfb"
+    password: "GeregetR8cvQHzYr"
+
+  - name: "%F0%9F%87%AF%F0%9F%87%B5JP-84.247.155.196-0312"
+    type: "ss"
+    server: "84.247.155.196"
+    port: 443
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+
+  - name: "%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-0325"
+    type: "ss"
+    server: "5.188.181.201"
+    port: 9029
+    cipher: "aes-256-cfb"
+    password: "dU3DSNS8wYPXzEKw"
+
 proxy-groups:
   - name: Proxy
     type: select
@@ -1107,21 +1103,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
+      - "%E7%91%9E%E5%A3%AB+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+%E7%BA%BD%E7%BA%A6%28Prudential%29"
-      - "%E7%AB%8B%E9%99%B6%E5%AE%9B+V2CROSS.COM"
       - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
-      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0218"
       - "%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0163"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0162"
       - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.27.183-0168"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0167"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.18-0166"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.225-0203"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.129-0206"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-169.197.142.68-0246"
   - name: Auto
     type: url-test
     proxies:
@@ -1140,21 +1136,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
+      - "%E7%91%9E%E5%A3%AB+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+%E7%BA%BD%E7%BA%A6%28Prudential%29"
-      - "%E7%AB%8B%E9%99%B6%E5%AE%9B+V2CROSS.COM"
       - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
-      - "%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM"
-      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0218"
       - "%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0163"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0162"
       - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.27.183-0168"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0167"
       - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.18-0166"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.225-0203"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-38.22.17.129-0206"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-169.197.142.68-0246"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
