@@ -130,30 +130,49 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E6%B3%95%E5%9B%BD+%E5%9B%BD%E9%99%85%E8%88%AA%E7%A9%BA%E7%94%B5%E8%AE%AF%E9%9B%86%E5%9B%A2%E5%85%AC%E5%8F%B8%28SITA%29"
-    type: "trojan"
-    server: "sclass-c2.catcat321.com"
-    port: 20003
-    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    sni: "hk.catxstar.com"
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "104.20.30.241"
+    port: 2083
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    sni: "hhh-73a.pages.dev"
     udp: true
 
-  - name: "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
+  - name: "%E6%96%B0%E5%8A%A0%E5%9D%A1+DigitalOcean%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
     type: "vless"
-    server: "196.196.148.227"
+    server: "209.97.163.209"
     port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    network: "tcp"
-    sni: "6d0d3ct.se5.h1clayd.shop"
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    network: "ws"
+    sni: "v1n3.11676767.xyz"
     udp: true
 
-  - name: "%E8%8D%B7%E5%85%B0+V2CROSS.COM"
+  - name: "%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A+%E5%90%89%E9%9A%86%E5%9D%A1Cloudflare+Warp%E8%8A%82%E7%82%B9"
     type: "vless"
-    server: "130.78.23.12"
+    server: "8.39.125.101"
+    port: 2087
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    sni: "hhh-73a.pages.dev"
+    udp: true
+
+  - name: "%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A+V2CROSS.COM"
+    type: "vless"
+    server: "140.83.53.180"
     port: 443
-    uuid: "2b884bbc-5674-4360-a782-62189b5ec314"
-    network: "tcp"
-    sni: "de3.global-cdn.org"
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    network: "ws"
+    sni: "v1n3.11676767.xyz"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "104.17.136.185"
+    port: 2083
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    sni: "hhh-73a.pages.dev"
     udp: true
 
   - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
@@ -163,13 +182,80 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
+  - name: "%E6%97%A5%E6%9C%AC+%E4%B8%9C%E4%BA%ACAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
+    type: "trojan"
+    server: "sclass-c2.catcat321.com"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
+    udp: true
+
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E8%8D%B7%E5%85%B0+V2CROSS.COM"
     type: "vless"
-    server: "196.196.148.234"
+    server: "188.164.248.110"
     port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    network: "tcp"
-    sni: "8cc3e3t.us12.safetunn.shop"
+    uuid: "13134515-adc7-404b-8d2a-f9ad99e8dcbd"
+    network: "ws"
+    sni: "imanvipreserved.pages.dev"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "172.67.67.89"
+    port: 443
+    uuid: "4859c235-2530-4062-9a0b-ea859cbbf861"
+    network: "ws"
+    sni: "1.proxy2.us.ci."
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "162.159.158.179"
+    port: 443
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    sni: "iok990.pages.dev"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+    type: "vless"
+    server: "137.184.159.228"
+    port: 8443
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    network: "ws"
+    sni: "v1n3.11676767.xyz"
+    udp: true
+
+  - name: "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+    type: "ss"
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
+    type: "vless"
+    server: "217.154.185.87"
+    port: 443
+    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    network: "ws"
+    sni: "app-base-njw3ky.pages.dev"
+    udp: true
+
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "172.66.214.90"
+    port: 2087
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    sni: "hhh-73a.pages.dev"
     udp: true
 
   - name: "%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0112"
@@ -1024,79 +1110,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "cdBIDV42DCwnfIN"
 
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-15.204.247.206-0241"
-    type: "ss"
-    server: "15.204.247.206"
-    port: 4444
-    cipher: "aes-256-gcm"
-    password: "pKEW8JPByTVTLtM"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-94.156.250.148-0246"
-    type: "ss"
-    server: "94.156.250.148"
-    port: 7001
-    cipher: "aes-256-gcm"
-    password: "RexnBgU7EV5ADxG"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.178-0501"
-    type: "ss"
-    server: "82.38.31.178"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%A6%F0%9F%87%B9AT-152.53.1.57-0224"
-    type: "ss"
-    server: "152.53.1.57"
-    port: 8388
-    cipher: "chacha20-ietf-poly1305"
-    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-15.204.246.132-0245"
-    type: "ss"
-    server: "15.204.246.132"
-    port: 7307
-    cipher: "aes-256-gcm"
-    password: "FoOiGlkAA9yPEGP"
-
-  - name: "🏁RELAY-141.193.213.20-1765"
-    type: "vmess"
-    server: "news.zoom.us"
-    port: 8443
-    cipher: "auto"
-    uuid: "bd67fcd2-ec34-40a6-aac6-67731f2d7011"
-    alterId: 0
-    network: "ws"
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.218-0240"
-    type: "ss"
-    server: "82.38.31.218"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "%F0%9F%87%BA%F0%9F%87%B8US-157.254.38.210-0247"
-    type: "trojan"
-    server: "sclass-c2.catcat321.com"
-    port: 20003
-    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    sni: "hk.catxstar.com"
-    udp: true
-
-  - name: "%F0%9F%87%A8%F0%9F%87%ADCH-79.127.184.104-0238"
-    type: "ss"
-    server: "79.127.184.104"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.219-0244"
-    type: "ss"
-    server: "82.38.31.219"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
 proxy-groups:
   - name: Proxy
     type: select
@@ -1117,21 +1130,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E6%B3%95%E5%9B%BD+%E5%9B%BD%E9%99%85%E8%88%AA%E7%A9%BA%E7%94%B5%E8%AE%AF%E9%9B%86%E5%9B%A2%E5%85%AC%E5%8F%B8%28SITA%29"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%E8%8D%B7%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E6%96%B0%E5%8A%A0%E5%9D%A1+DigitalOcean%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
+      - "%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A+%E5%90%89%E9%9A%86%E5%9D%A1Cloudflare+Warp%E8%8A%82%E7%82%B9"
+      - "%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0112"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0115"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0117"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0114"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-137.184.89.151-0116"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.27.183-0118"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.18-0119"
-      - "%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0170"
-      - "%F0%9F%87%A6%F0%9F%87%AAAE-151.241.19.36-0127"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-137.184.174.93-0182"
+      - "%E6%97%A5%E6%9C%AC+%E4%B8%9C%E4%BA%ACAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E8%8D%B7%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
   - name: Auto
     type: url-test
     proxies:
@@ -1150,21 +1163,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E6%B3%95%E5%9B%BD+%E5%9B%BD%E9%99%85%E8%88%AA%E7%A9%BA%E7%94%B5%E8%AE%AF%E9%9B%86%E5%9B%A2%E5%85%AC%E5%8F%B8%28SITA%29"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%E8%8D%B7%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E6%96%B0%E5%8A%A0%E5%9D%A1+DigitalOcean%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
+      - "%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A+%E5%90%89%E9%9A%86%E5%9D%A1Cloudflare+Warp%E8%8A%82%E7%82%B9"
+      - "%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
       - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
-      - "%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0112"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0115"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0117"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0114"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-137.184.89.151-0116"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-84.20.27.183-0118"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.18-0119"
-      - "%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0170"
-      - "%F0%9F%87%A6%F0%9F%87%AAAE-151.241.19.36-0127"
-      - "%F0%9F%87%A8%F0%9F%87%A6CA-137.184.174.93-0182"
+      - "%E6%97%A5%E6%9C%AC+%E4%B8%9C%E4%BA%ACAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E8%8D%B7%E5%85%B0+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+      - "%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM"
+      - "%E8%8B%B1%E5%9B%BD+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
