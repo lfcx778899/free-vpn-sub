@@ -130,40 +130,13 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
+  - name: "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
     type: "vless"
-    server: "132.243.65.220"
-    port: 8443
-    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    server: "45.198.0.90"
+    port: 10443
+    uuid: "a5073f2f-980e-4692-9228-2a9b9612641a"
     network: "xhttp"
-    sni: "ee3.relayhub.icu"
-    udp: true
-
-  - name: "%E7%91%9E%E5%85%B8+V2CROSS.COM"
-    type: "vless"
-    server: "barbered-mattocks.video-streams.org"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    network: "ws"
-    sni: "barbered-mattocks.video-streams.org"
-    udp: true
-
-  - name: "%E7%BE%8E%E5%9B%BD+Fastly%E5%85%A8%E7%90%83Anycast%E8%8A%82%E7%82%B9"
-    type: "vless"
-    server: "151.101.65.242"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    network: "ws"
-    sni: "barbered-mattocks.video-streams.org"
-    udp: true
-
-  - name: "%E7%91%9E%E5%85%B8+V2CROSS.COM"
-    type: "vless"
-    server: "joyfuller-altruists.quick-cdn.net"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    network: "ws"
-    sni: "joyfuller-altruists.quick-cdn.net"
+    sni: "sirnichki.online"
     udp: true
 
   - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
@@ -175,49 +148,13 @@ proxies:
     sni: "tool.toolfable.com"
     udp: true
 
-  - name: "%E4%BB%A5%E8%89%B2%E5%88%97+V2CROSS.COM"
-    type: "vless"
-    server: "79.182.39.16"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
-    sni: "15b171g.nl7.h1clayd.click"
-    udp: true
-
   - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
     type: "vless"
-    server: "199.232.153.242"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    network: "ws"
-    sni: "anecdotal-part.video-streams.org"
-    udp: true
-
-  - name: "%E7%91%9E%E5%85%B8+V2CROSS.COM"
-    type: "vless"
-    server: "piracy-android.video-streams.org"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    network: "ws"
-    sni: "piracy-android.video-streams.org"
-    udp: true
-
-  - name: "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
-    type: "vless"
-    server: "45.194.66.124"
-    port: 9443
-    uuid: "a5073f2f-980e-4692-9228-2a9b9612641a"
-    network: "tcp"
-    sni: "sirnichki.online"
-    udp: true
-
-  - name: "%E5%B7%B4%E8%A5%BF+V2CROSS.COM"
-    type: "vless"
-    server: "179.253.95.160"
-    port: 2053
-    uuid: "fbbdf872-2537-4cb3-bcf8-0b754789a7c2"
+    server: "132.243.65.220"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     network: "xhttp"
-    sni: "streamlive.portal-guard.com"
+    sni: "ee3.relayhub.icu"
     udp: true
 
   - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0178"
@@ -1095,6 +1032,55 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.145-0226"
+    type: "ss"
+    server: "82.153.62.145"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.81-0233"
+    type: "ss"
+    server: "82.153.62.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%BA%F0%9F%87%A6UA-185.164.175.81-0324"
+    type: "ss"
+    server: "185.164.175.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.54-0251"
+    type: "ss"
+    server: "82.153.233.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%B3%F0%9F%87%B1NL-109.201.152.181-8331"
+    type: "ss"
+    server: "109.201.152.181"
+    port: 443
+    cipher: "aes-128-cfb"
+    password: "shadowsocks"
+
+  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.90-0216"
+    type: "ss"
+    server: "82.153.62.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.81-0247"
+    type: "ss"
+    server: "151.242.31.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
 proxy-groups:
   - name: Proxy
     type: select
@@ -1115,21 +1101,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+Fastly%E5%85%A8%E7%90%83Anycast%E8%8A%82%E7%82%B9"
-      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
-      - "%E4%BB%A5%E8%89%B2%E5%88%97+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
       - "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
-      - "%E5%B7%B4%E8%A5%BF+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0178"
       - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.180-0240"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.27-0184"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.81-0186"
       - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.207-0206"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.9-0181"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.171-0333"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-5483"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.45-0188"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.209-0352"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.216-0177"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.117-0162"
   - name: Auto
     type: url-test
     proxies:
@@ -1148,21 +1134,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+Fastly%E5%85%A8%E7%90%83Anycast%E8%8A%82%E7%82%B9"
-      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
-      - "%E4%BB%A5%E8%89%B2%E5%88%97+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
-      - "%E7%91%9E%E5%85%B8+V2CROSS.COM"
       - "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
-      - "%E5%B7%B4%E8%A5%BF+V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0178"
       - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.180-0240"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.27-0184"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.81-0186"
       - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.207-0206"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.9-0181"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.171-0333"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-5483"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.45-0188"
+      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.209-0352"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.216-0177"
+      - "%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.117-0162"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
