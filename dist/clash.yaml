@@ -130,30 +130,77 @@ proxies:
     alterId: 0
     network: "ws"
 
-  - name: "%E9%A6%99%E6%B8%AF+%E9%98%BF%E9%87%8C%E4%BA%91"
-    type: "ss"
-    server: "47.87.184.48"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+  - name: "新西兰 V2CROSS.COM"
+    type: "vmess"
+    server: "202.50.253.87"
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    network: "tcp"
 
-  - name: "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
     type: "vless"
-    server: "cdn.playremote.stream"
+    server: "www.zzh9.cc.cd"
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
+    uuid: "cf2f070b-5bac-4fed-8e93-73b29eae513f"
     network: "ws"
-    sni: "cdn.playremote.stream"
+    sni: "www.zzh9.cc.cd"
     udp: true
 
-  - name: "%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2"
+  - name: "%E5%B7%B4%E8%A5%BF%E5%9C%A3%E4%BF%9D%E7%BD%97+CloudFlare%E8%8A%82%E7%82%B9"
     type: "vless"
-    server: "aisplay.ais.co.th"
+    server: "188.114.97.6"
     port: 80
-    uuid: "1c5c61e1-af38-4424-a445-fe0f607de15c"
+    uuid: "33ebe52d-cd35-4d0f-a3e9-14adb7ff1ff4"
     network: "ws"
-    sni: "aisplay.ais.co.th"
+    sni: "188.114.97.6"
     udp: true
+
+  - name: "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
+    type: "vless"
+    server: "45.194.66.124"
+    port: 10443
+    uuid: "a5073f2f-980e-4692-9228-2a9b9612641a"
+    network: "xhttp"
+    sni: "sirnichki.online"
+    udp: true
+
+  - name: "新西兰 V2CROSS.COM"
+    type: "vmess"
+    server: "202.50.253.60"
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    network: "tcp"
+
+  - name: "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "relieved-alexia-voice-google-7eb68f94.koyeb.app"
+    port: 443
+    uuid: "640943ce-18c9-4136-bc26-edd525292e1a"
+    network: "ws"
+    sni: "relieved-alexia-voice-google-7eb68f94.koyeb.app"
+    udp: true
+
+  - name: "%E5%B7%B4%E8%A5%BF%E5%9C%A3%E4%BF%9D%E7%BD%97+CloudFlare%E8%8A%82%E7%82%B9"
+    type: "vless"
+    server: "188.114.96.9"
+    port: 443
+    uuid: "2e305ebe-f6e6-4689-b32f-cd04ab5ff541"
+    network: "ws"
+    sni: "idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev"
+    udp: true
+
+  - name: "罗马尼亚 V2CROSS.COM"
+    type: "vmess"
+    server: "89.44.193.52"
+    port: 443
+    cipher: "auto"
+    uuid: "34417210-fdd7-4168-f99f-9b68e8874a7d"
+    alterId: 0
+    network: "ws"
 
   - name: "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
     type: "vless"
@@ -166,20 +213,11 @@ proxies:
 
   - name: "%E7%BE%8E%E5%9B%BD+Xerox"
     type: "vless"
-    server: "13.141.36.136"
+    server: "13.141.36.33"
     port: 443
     uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
     network: "xhttp"
-    sni: "fc82dfx.nl8.h1clayd.click"
-    udp: true
-
-  - name: "%E8%8B%B1%E5%9B%BD+%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A4%A7%E5%AD%A6"
-    type: "vless"
-    server: "es1.efv.me"
-    port: 443
-    uuid: "a44e64bc-72fb-41e6-97ac-54ab1b97d7b9"
-    network: "xhttp"
-    sni: "es1.efv.me"
+    sni: "80cb66x.nl13.h1clayd.click"
     udp: true
 
   - name: "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-0162"
@@ -1057,34 +1095,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "%F0%9F%87%AF%F0%9F%87%B5JP-82.47.148.18-5155"
-    type: "ss"
-    server: "82.47.148.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.54-0295"
-    type: "ss"
-    server: "82.153.233.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.29-5284"
-    type: "ss"
-    server: "202.50.253.29"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.128-5279"
-    type: "ss"
-    server: "202.50.253.128"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
 proxy-groups:
   - name: Proxy
     type: select
@@ -1105,21 +1115,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E9%A6%99%E6%B8%AF+%E9%98%BF%E9%87%8C%E4%BA%91"
-      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2"
+      - "新西兰 V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E5%B7%B4%E8%A5%BF%E5%9C%A3%E4%BF%9D%E7%BD%97+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
+      - "新西兰 V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E5%B7%B4%E8%A5%BF%E5%9C%A3%E4%BF%9D%E7%BD%97+CloudFlare%E8%8A%82%E7%82%B9"
+      - "罗马尼亚 V2CROSS.COM"
       - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
       - "%E7%BE%8E%E5%9B%BD+Xerox"
-      - "%E8%8B%B1%E5%9B%BD+%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A4%A7%E5%AD%A6"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-0162"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.9-0165"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.63-0169"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0161"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.27-0164"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-0174"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.9-0212"
-      - "%F0%9F%87%BA%F0%9F%87%A6UA-178.93.231.18-0185"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-185.122.130.18-0326"
   - name: Auto
     type: url-test
     proxies:
@@ -1138,21 +1148,21 @@ proxy-groups:
       - "github.com/freefq%20-%20%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E7%A7%BB%E5%8A%A8%2012"
       - "github.com/freefq - 美国Fastly全球Anycast节点 13"
       - "github.com/freefq - 美国CloudFlare节点 14"
-      - "%E9%A6%99%E6%B8%AF+%E9%98%BF%E9%87%8C%E4%BA%91"
-      - "%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM"
-      - "%E7%BE%8E%E5%9B%BD+%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2"
+      - "新西兰 V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E5%B7%B4%E8%A5%BF%E5%9C%A3%E4%BF%9D%E7%BD%97+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E5%8D%97%E9%9D%9E+V2CROSS.COM"
+      - "新西兰 V2CROSS.COM"
+      - "%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9"
+      - "%E5%B7%B4%E8%A5%BF%E5%9C%A3%E4%BF%9D%E7%BD%97+CloudFlare%E8%8A%82%E7%82%B9"
+      - "罗马尼亚 V2CROSS.COM"
       - "%E7%BE%8E%E5%9B%BD+V2CROSS.COM"
       - "%E7%BE%8E%E5%9B%BD+Xerox"
-      - "%E8%8B%B1%E5%9B%BD+%E6%A1%91%E5%BE%B7%E5%85%B0%E5%A4%A7%E5%AD%A6"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.18-0162"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.9-0165"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.63-0169"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.54-0161"
       - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.27-0164"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.72-0174"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.9-0212"
-      - "%F0%9F%87%BA%F0%9F%87%A6UA-178.93.231.18-0185"
-      - "%F0%9F%87%BA%F0%9F%87%B8US-185.122.130.18-0326"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
